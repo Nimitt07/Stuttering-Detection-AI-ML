@@ -1,2 +1,7 @@
-# Stuttering-Detection-AI-ML-
-As a part of a team project work we created a ML model to detected whether the given voice is fluent or disfluent
+# Course project for CS204T(Artifical Intelligence)
+
+Topic: Stuttering Detection Using Utterance-Level embeddings
+
+Team no.: 18
+
+More info regarding the topic in the problem statement file
